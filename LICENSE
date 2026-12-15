@@ -1,0 +1,42 @@
+THE FLOW ENGINE — PROPRIETARY SOFTWARE LICENSE & END-USER LICENSE AGREEMENT (EULA)
+
+Copyright (c) 2026 dv5556 (The Flow Engine). All Rights Reserved.
+
+NOTICE TO USER:
+This software, including compiled binaries, installers, visual assets, textures,
+mascot artwork, UI/UX designs, procedural audio algorithms, and documentation
+(collectively, the "Software"), is the proprietary intellectual property of dv5556.
+The Software is licensed, not sold.
+
+1. GRANT OF LICENSE
+Subject to compliance with this Agreement, the Licensor grants you a limited,
+non-exclusive, non-transferable, revocable license to download, install, and
+execute the official compiled executable distribution of The Flow Engine on
+personal Windows devices owned or controlled by you.
+
+2. STRICT RESTRICTIONS
+Unless expressly authorized in writing by the Licensor, you may NOT:
+  a) Copy, reproduce, distribute, sublicense, sell, resell, rent, lease, or
+     host the Software (or any component, texture, mascot, or design asset
+     thereof) to any third party, nor offer it as a competing product or SaaS;
+  b) Reverse engineer, decompile, disassemble, decrypt bytecode/binaries, or
+     otherwise attempt to derive source code, UI layouts, DSP audio synthesis
+     formulas, or underlying algorithms from the Software, except strictly to
+     the extent permitted by non-waivable applicable law;
+  c) Modify, adapt, translate, white-label, or create derivative works based
+     upon the Software, or remove proprietary notices, branding, or trademarks.
+
+3. OWNERSHIP & DATA PRIVACY
+The Licensor retains all right, title, and interest worldwide in and to the
+Software and all intellectual property rights therein. All personal work logs,
+sprint reflections, and local JSON archives created by your use of the Software
+remain exclusively yours on your local device.
+
+4. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR
+A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. IN NO EVENT SHALL THE LICENSOR BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES
+ARISING FROM USE OR INABILITY TO USE THE SOFTWARE.
+
+Contact: dvfungaming@gmail.com

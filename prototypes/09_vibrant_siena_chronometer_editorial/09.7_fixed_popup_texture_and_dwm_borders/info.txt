@@ -1,0 +1,4 @@
+Prototype: 09.7
+Kind: Minor
+Label: fixed_popup_texture_and_dwm_borders
+Captured At: 2026-12-14T00:32:16.313914

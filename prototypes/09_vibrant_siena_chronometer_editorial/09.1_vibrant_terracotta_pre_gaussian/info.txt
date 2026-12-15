@@ -1,0 +1,3 @@
+Prototype: 13
+Label: before_smooth_gaussian_glass_fix
+Captured At: 2026-12-13T23:50:48.090995
