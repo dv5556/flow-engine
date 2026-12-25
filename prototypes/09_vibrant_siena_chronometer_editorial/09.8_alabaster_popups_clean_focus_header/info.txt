@@ -1,0 +1,4 @@
+Prototype: 09.8
+Kind: Minor
+Label: alabaster_popups_clean_focus_header
+Captured At: 2026-12-14T00:40:53.235958

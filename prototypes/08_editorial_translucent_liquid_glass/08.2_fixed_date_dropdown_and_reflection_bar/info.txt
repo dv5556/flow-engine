@@ -1,0 +1,3 @@
+Prototype: 10
+Label: fixed_date_dropdown_and_reflection_bar
+Captured At: 2026-12-13T13:32:41.010636
